@@ -54,7 +54,7 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);font
 <figure style="margin:1rem 0"><img src="fig2_top2.svg" alt="Sem Top 2"></figure>
 
 <h2>Incerteza</h2>
-<p>A expectância média é de +13,95 $ por trade. O intervalo de confiança de 95%, calculado por blocos de 12 trades, vai de -12,99 $ a +51,73 $. <strong>O intervalo inclui zero</strong>, por isso esta amostra não permite distinguir a vantagem do acaso.</p>
+<p>A expectância média é de +13,95 $ por trade. O intervalo de confiança de 95%, calculado por blocos na grelha do servidor (n = 253), vai de −0,092 R a +0,733 R (e na amostra de 2026, n = 82, de −0,527 R a +0,904 R). <strong>O intervalo inclui zero</strong>, por isso esta amostra não permite distinguir a vantagem do acaso.</p>
 <p>Com a mesma média e dispersão, seriam precisos cerca de 2.000 trades para o intervalo deixar de incluir zero. Ao ritmo desta estratégia, isso são vários anos de dados reais.</p>
 <figure style="margin:1rem 0"><img src="fig3_bootstrap.svg" alt="Bootstrap"></figure>
 
@@ -80,7 +80,7 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);font
 <thead><tr><th>Cenário</th><th>Conversão até conta financiada</th><th>Sem payout em 24 meses</th><th>Prejuízo no ano 2</th></tr></thead>
 <tbody>
 <tr><td>Linha de base sem vantagem (média zero)</td><td>18,9% a 19,2%</td><td>72,4% a 73,0%</td><td>44,0% a 46,8%</td></tr>
-<tr><td>Backtest, teto 1,0% e máx. 2 posições, amostra completa (226 trades)</td><td>50,6%</td><td>42,1%</td><td>18,1%</td></tr>
+<tr><td>Backtest, teto 1,0% e máx. 2 posições, amostra completa (253 trades)</td><td>50,6%</td><td>42,1%</td><td>18,1%</td></tr>
 <tr><td>Backtest, teto 1,0% e máx. 2 posições, desde julho de 2024 (189 trades)</td><td>39,4%</td><td>52,2%</td><td>24,2%</td></tr>
 <tr><td>Backtest sem os 2 maiores ganhos</td><td>9,7% a 15,6%</td><td>82,0% a 86,2%</td><td>n/d</td></tr>
 <tr><td>Sem os 2 maiores ganhos, também centrado em zero</td><td>15,1%</td><td>n/d</td><td>n/d</td></tr>
